@@ -1,0 +1,9 @@
+:root {
+  --primary-bg: #3484ec;
+  --hover-text: white;
+  --text-color: rgb(255, 255, 255);
+  --border-input: rgba(255, 255, 255, 0.158);
+  --bg-item: rgba(0, 0, 0, 0.164);
+  --bg-site: linear-gradient(135deg, #141414 0%, #252525 100%);
+  --bg-site-decorencion: linear-gradient(135deg, #8cb4e92f, #3484ec42 );
+}

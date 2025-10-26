@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('cores.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Urbanist", sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.tabela-container {
+    position: relative;
+    width: 80%;
+    background: var(--bg-item);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.253);
+    border-radius: 16px;
+    padding: 20px 30px;
+    margin: 30px 0;
+}
+
+.tabela-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.btn-adicionar {
+    background-color: var(--primary-bg);
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: "Urbanist", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-adicionar:hover {
+    background-color: var(--primary-bg);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(93, 95, 239, 0.3);
+}
+
+.btn-adicionar i {
+    font-size: 1rem;
+}
+
+h1 {
+    text-align: center;
+    color: var(--text-color);
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    color: var(--text-color);
+}
+
+thead {
+    height: 50px;
+    background-color: var(--primary-bg);
+    color: white;
+}
+
+thead th:first-child {
+    border-top-left-radius: 12px;
+}
+
+thead th:last-child {
+    border-top-right-radius: 12px;
+}
+
+th,
+td {
+    padding: 10px 16px;
+    text-align: left;
+}
+
+th {
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+tr:hover {
+    background-color: rgba(204, 204, 204, 0.103);
+    transition: background 0.3s;
+}
+
+.nenhum-usuario {
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+    color: #ffffff;
+    border-radius: 12px;
+    background: #adadad;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.nenhum-usuario i {
+    font-size: 2.5rem;
+    opacity: 0.8;
+}
+
+.nenhum-usuario p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+td a {
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    font-family: "Urbanist", sans-serif;
+    min-width: 90px;
+    justify-content: center;
+}
+
+td a i {
+    font-size: 0.9rem;
+}
+
+td a.btn-editar {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+td a.btn-editar:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(255, 193, 7, 0.4);
+}
+
+td a.btn-excluir {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+td a.btn-excluir:hover {
+    background-color: #b02a37;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(220, 53, 69, 0.4);
+}
+
+.input-group {
+    position: relative;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 45px 10px 17px;
+    border-radius: 12px;
+    color: var(--text-color);
+    font-size: 14px;
+    outline: none;
+    font-family: "Urbanist", sans-serif;
+    box-sizing: border-box;
+    border: 1px solid var(--border-input);
+    transition: all 0.3s ease;
+    background: none;
+}
+
+.input-group input:focus {
+    border-color: var(--primary-bg);
+    box-shadow: 0 0 0 3px rgba(93, 95, 239, 0.1);
+}
+
+.input-group label {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.3s;
+    font-size: 14px;
+    padding: 0 5px;
+    border-radius: 5px;
+    z-index: 10;
+}
+
+.input-group input:focus+label,
+.input-group input:not(:placeholder-shown)+label {
+    top: 0px;
+    left: 10px;
+    font-size: 12px;
+    color: var(--primary-bg);
+    background: rgb(24, 24, 24);
+    font-weight: 600;
+}
+
+.input-group .search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+    font-size: 1rem;
+    pointer-events: none;
+    transition: color 0.3s ease;
+}
+
+.input-group input:focus~.search-icon {
+    color: var(--primary-bg);
+}
+
+@media (max-width: 768px) {
+    .tabela-container {
+        width: 95%;
+        padding: 15px 20px;
+    }
+
+    .tabela-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .tabela-header h1 {
+        font-size: 1.5rem;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    td a span {
+        display: none;
+    }
+
+    td a {
+        min-width: auto;
+        padding: 8px 12px;
+    }
+
+    td a i {
+        font-size: 1rem;
+    }
+}
